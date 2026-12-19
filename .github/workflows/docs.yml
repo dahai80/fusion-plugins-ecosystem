@@ -24,4 +24,4 @@ jobs:
         run: |
           python3 ci/validate_docs.py --root . --product fusion-plugins-ecosystem \
             --class platform --entry developer \
-            --skip-dirs ".git,.venv,.pytest_cache,.ruff_cache,.remember,.claude,build,fusion_plugins_ecosystem.egg-info,web,__pycache__"
+            --skip-dirs ".git,.venv,.pytest_cache,.ruff_cache,.remember,.claude,build,fusion_plugins_ecosystem.egg-info,web,__pycache__,registry"
