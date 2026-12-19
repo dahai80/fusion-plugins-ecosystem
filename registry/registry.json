@@ -1,0 +1,19 @@
+{
+    "schemaVersion": 0,
+    "plugins": [
+        {
+            "name": "registry-smoke",
+            "version": "1.0.0",
+            "description": "Harmless smoke-test plugin for integrity-pinned registry installation",
+            "commands": [
+                "./commands/registry-smoke.md"
+            ],
+            "source": {
+                "type": "git-subdir",
+                "url": "dahai80/fusion-plugins-ecosystem",
+                "path": "registry/plugins/registry-smoke",
+                "sha": "8f0719c1e3c903523f4edda37166e6eb124a159c"
+            }
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "name": "registry-smoke",
+    "version": "1.0.0",
+    "description": "Harmless smoke-test plugin for integrity-pinned registry installation",
+    "commands": [
+        "./commands/registry-smoke.md"
+    ]
+}
