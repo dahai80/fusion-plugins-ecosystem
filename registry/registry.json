@@ -12,7 +12,7 @@
                 "type": "git-subdir",
                 "url": "dahai80/fusion-plugins-ecosystem",
                 "path": "registry/plugins/registry-smoke",
-                "sha": "8f0719c1e3c903523f4edda37166e6eb124a159c"
+                "sha": "fdbed944059c83aeddbeefd53695909677f13794"
             }
         }
     ]
